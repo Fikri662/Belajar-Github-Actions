@@ -10,3 +10,13 @@ export function isValidProduct(name: string, price: number): boolean {
 	}
 	return true;
 }
+
+type Product = {
+  id: number;
+  price: number;
+};
+
+const product: Product = {
+  id: 1,
+  price: "150000",
+};
