@@ -1,0 +1,13 @@
+name: Pemeriksaan Project
+on: [push, pull_request]
+
+jobs:
+  quality-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ambil kode project
+        uses: actions/checkout@v4
+      - name: Siapkan Bun
+        uses: oven-sh/setup-bun@v2
+      - name: Pasang dependency
+        run: bun ci
