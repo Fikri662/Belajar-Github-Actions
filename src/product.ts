@@ -1,5 +1,5 @@
 export function total(price: number, qty: number): number {
-	return price * qty;
+	return price + qty;
 }
 
 export function isValidProduct(name: string, price: number): boolean {
